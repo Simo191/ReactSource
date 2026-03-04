@@ -1,0 +1,39 @@
+{
+  "name": "Acompte",
+  "type": "object",
+  "title": "Acompte",
+  "description": "Avances, acomptes et d\u00e9comptes partiels",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "title": "Date"
+    },
+    "entreprise": {
+      "type": "string",
+      "title": "Entreprise"
+    },
+    "details": {
+      "type": "string",
+      "title": "D\u00e9tails"
+    },
+    "montant_ht_soumis_tva": {
+      "type": "number",
+      "title": "Montant HT soumis \u00e0 TVA (\u20ac)",
+      "default": 0
+    },
+    "montant_non_soumis_tva": {
+      "type": "number",
+      "title": "Non soumis \u00e0 TVA (\u20ac)",
+      "default": 0
+    }
+  },
+  "required": [
+    "marche_id",
+    "entreprise"
+  ]
+}

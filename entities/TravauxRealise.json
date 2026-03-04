@@ -1,0 +1,51 @@
+{
+  "name": "TravauxRealise",
+  "type": "object",
+  "title": "Travaux R\u00e9alis\u00e9",
+  "description": "R\u00e9capitulatif des travaux r\u00e9alis\u00e9s (prix de base, nouveaux, provisoires)",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "categorie": {
+      "type": "string",
+      "title": "Cat\u00e9gorie",
+      "enum": [
+        "Prix de Base",
+        "Prix Nouveaux",
+        "Prix Provisoires"
+      ]
+    },
+    "nature_ouvrage": {
+      "type": "string",
+      "title": "Nature d'ouvrage"
+    },
+    "periode": {
+      "type": "string",
+      "title": "P\u00e9riode"
+    },
+    "coefficient": {
+      "type": "string",
+      "title": "Coef."
+    },
+    "libelle": {
+      "type": "string",
+      "title": "Libell\u00e9"
+    },
+    "montant_ht": {
+      "type": "number",
+      "title": "Montant HT (\u20ac)",
+      "default": 0
+    },
+    "observations": {
+      "type": "string",
+      "title": "Observations"
+    }
+  },
+  "required": [
+    "marche_id",
+    "categorie",
+    "libelle"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Reserve",
+  "type": "object",
+  "title": "R\u00e9serve",
+  "description": "R\u00e9serves assorties au D\u00e9compte G\u00e9n\u00e9ral",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "type_reserve": {
+      "type": "string",
+      "title": "Type de r\u00e9serve",
+      "enum": [
+        "PV de R\u00e9ception",
+        "D\u00e9sordres GPA",
+        "CMF et Pr\u00e9judices"
+      ]
+    },
+    "objet": {
+      "type": "string",
+      "title": "Objet de la r\u00e9serve"
+    },
+    "delai_levee": {
+      "type": "string",
+      "title": "D\u00e9lai imparti"
+    },
+    "estimation_ht": {
+      "type": "number",
+      "title": "Estimation HT (\u20ac)",
+      "default": 0
+    }
+  },
+  "required": [
+    "marche_id",
+    "type_reserve"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "SousCompteImputation",
+  "type": "object",
+  "title": "Sous-Compte d'Imputation",
+  "description": "Sous-comptes rattach\u00e9s \u00e0 un compte d'imputation",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "compte_imputation_id": {
+      "type": "string",
+      "title": "Compte d'Imputation ID"
+    },
+    "numero_sous_compte": {
+      "type": "string",
+      "title": "N\u00b0 Sous-Compte"
+    },
+    "libelle": {
+      "type": "string",
+      "title": "Libell\u00e9"
+    },
+    "montant_budget": {
+      "type": "number",
+      "title": "Montant Budget (\u20ac)",
+      "default": 0
+    },
+    "montant_engage": {
+      "type": "number",
+      "title": "Montant Engag\u00e9 (\u20ac)",
+      "default": 0
+    },
+    "observations": {
+      "type": "string",
+      "title": "Observations"
+    }
+  },
+  "required": [
+    "marche_id",
+    "compte_imputation_id",
+    "libelle"
+  ]
+}

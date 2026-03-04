@@ -1,0 +1,75 @@
+{
+  "name": "Delai",
+  "type": "object",
+  "title": "D\u00e9lai",
+  "description": "D\u00e9lais d'ex\u00e9cution et p\u00e9nalit\u00e9s associ\u00e9es",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "libelle": {
+      "type": "string",
+      "title": "Libell\u00e9 du d\u00e9lai"
+    },
+    "indice_modification": {
+      "type": "string",
+      "title": "N\u00b0 Indice de modification"
+    },
+    "duree_delai": {
+      "type": "number",
+      "title": "Dur\u00e9e du d\u00e9lai (j)"
+    },
+    "unite": {
+      "type": "string",
+      "title": "Unit\u00e9"
+    },
+    "numero_os": {
+      "type": "string",
+      "title": "N\u00b0 OS ou article CPS"
+    },
+    "date_debut": {
+      "type": "string",
+      "format": "date",
+      "title": "Date d\u00e9but pr\u00e9vue"
+    },
+    "date_fin_prevue": {
+      "type": "string",
+      "format": "date",
+      "title": "Date fin pr\u00e9vue"
+    },
+    "date_fin_reelle": {
+      "type": "string",
+      "format": "date",
+      "title": "Date fin r\u00e9elle"
+    },
+    "constatation": {
+      "type": "string",
+      "title": "Constatation fin du d\u00e9lai"
+    },
+    "duree_reelle": {
+      "type": "number",
+      "title": "Dur\u00e9e R\u00e9elle (j)"
+    },
+    "depassement": {
+      "type": "number",
+      "title": "D\u00e9passement (j)"
+    },
+    "montant_penalite_jour": {
+      "type": "number",
+      "title": "P\u00e9nalit\u00e9 journali\u00e8re (\u20ac/j)"
+    },
+    "montant_total_penalite": {
+      "type": "number",
+      "title": "Montant total p\u00e9nalit\u00e9 (\u20ac)"
+    },
+    "observations": {
+      "type": "string",
+      "title": "Observations"
+    }
+  },
+  "required": [
+    "marche_id",
+    "libelle"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Notification",
+  "type": "object",
+  "title": "Notification",
+  "description": "Notifications pour les utilisateurs",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "title": "Email utilisateur"
+    },
+    "type": {
+      "type": "string",
+      "title": "Type",
+      "enum": [
+        "deadline",
+        "status_change",
+        "data_upload",
+        "info"
+      ],
+      "default": "info"
+    },
+    "title": {
+      "type": "string",
+      "title": "Titre"
+    },
+    "message": {
+      "type": "string",
+      "title": "Message"
+    },
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "link": {
+      "type": "string",
+      "title": "Lien"
+    },
+    "read": {
+      "type": "boolean",
+      "title": "Lu",
+      "default": false
+    },
+    "priority": {
+      "type": "string",
+      "title": "Priorit\u00e9",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "medium"
+    }
+  },
+  "required": [
+    "user_email",
+    "title",
+    "message"
+  ]
+}

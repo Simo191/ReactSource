@@ -1,0 +1,25 @@
+{
+  "name": "NatureOuvrage",
+  "type": "object",
+  "title": "Nature d'Ouvrage",
+  "description": "Natures d'ouvrages du march\u00e9",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "libelle": {
+      "type": "string",
+      "title": "Libell\u00e9"
+    },
+    "masse_initiale": {
+      "type": "number",
+      "title": "Masse initiale (\u20ac)",
+      "default": 0
+    }
+  },
+  "required": [
+    "marche_id",
+    "libelle"
+  ]
+}

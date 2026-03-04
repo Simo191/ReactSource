@@ -1,0 +1,67 @@
+{
+  "name": "CompteImputation",
+  "type": "object",
+  "title": "Compte d'Imputation",
+  "description": "Comptes d'imputation pour la gestion budg\u00e9taire des march\u00e9s",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "numero_compte": {
+      "type": "string",
+      "title": "N\u00b0 de Compte"
+    },
+    "libelle": {
+      "type": "string",
+      "title": "Libell\u00e9"
+    },
+    "categorie": {
+      "type": "string",
+      "title": "Cat\u00e9gorie",
+      "enum": [
+        "Investissement",
+        "Fonctionnement",
+        "Personnel",
+        "Mat\u00e9riel",
+        "Sous-traitance",
+        "Autre"
+      ],
+      "default": "Investissement"
+    },
+    "montant_budget": {
+      "type": "number",
+      "title": "Montant Budget (\u20ac)",
+      "default": 0
+    },
+    "montant_engage": {
+      "type": "number",
+      "title": "Montant Engag\u00e9 (\u20ac)",
+      "default": 0
+    },
+    "date_creation": {
+      "type": "string",
+      "format": "date",
+      "title": "Date de Cr\u00e9ation"
+    },
+    "statut": {
+      "type": "string",
+      "title": "Statut",
+      "enum": [
+        "Actif",
+        "Cl\u00f4tur\u00e9",
+        "Suspendu"
+      ],
+      "default": "Actif"
+    },
+    "observations": {
+      "type": "string",
+      "title": "Observations"
+    }
+  },
+  "required": [
+    "marche_id",
+    "numero_compte",
+    "libelle"
+  ]
+}

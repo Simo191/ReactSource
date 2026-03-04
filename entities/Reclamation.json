@@ -1,0 +1,117 @@
+{
+  "name": "Reclamation",
+  "type": "object",
+  "title": "R\u00e9clamation",
+  "description": "Suivi des r\u00e9clamations et litiges (Claims)",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "numero": {
+      "type": "string",
+      "title": "N\u00b0"
+    },
+    "designation": {
+      "type": "string",
+      "title": "D\u00e9signation"
+    },
+    "motif": {
+      "type": "string",
+      "title": "Motifs / D\u00e9clencheur de l'\u00e9cart",
+      "enum": [
+        "Interruptions et reprises",
+        "Prolongement de d\u00e9lai",
+        "Impr\u00e9cision des donn\u00e9es d'entr\u00e9e",
+        "Modifications de programme/du cahier des charges",
+        "Demandes sp\u00e9cifiques SNCF R\u00e9seau",
+        "Non respect de ses obligations par SNCF R\u00e9seau",
+        "Causes ext\u00e9rieures",
+        "Manquements du titulaire",
+        "Retard de paiement",
+        "Autres"
+      ]
+    },
+    "responsabilite": {
+      "type": "string",
+      "title": "Responsabilit\u00e9",
+      "enum": [
+        "SNCF R",
+        "MOE externe",
+        "Entreprise",
+        "Ext\u00e9rieur",
+        ""
+      ]
+    },
+    "nature_depense": {
+      "type": "string",
+      "title": "Nature de d\u00e9penses",
+      "enum": [
+        "Immobilisations",
+        "Prix Nouveaux",
+        "Prix du march\u00e9 (Qt\u00e9 nouvelle)",
+        "Prix du march\u00e9 (Qt\u00e9 supl\u00e9mentaire)",
+        "Pertes de rendement",
+        "Contestation de p\u00e9nalit\u00e9s",
+        "Perte de CA",
+        "P\u00e9nalit\u00e9s",
+        "Indemnit\u00e9s R\u00e9seau",
+        "Int\u00e9r\u00eats moratoires"
+      ]
+    },
+    "type_montant": {
+      "type": "string",
+      "title": "Type",
+      "enum": [
+        "r\u00e9mun\u00e9ration",
+        "indemnitaire"
+      ],
+      "default": "r\u00e9mun\u00e9ration"
+    },
+    "montant_demande_titulaire": {
+      "type": "number",
+      "title": "Montant demande du Titulaire (\u20ac)",
+      "default": 0
+    },
+    "date_demande_titulaire": {
+      "type": "string",
+      "format": "date",
+      "title": "Date Demande du Titulaire"
+    },
+    "montant_proposition_moe": {
+      "type": "number",
+      "title": "Montant 1\u00e8re proposition MOE (\u20ac)",
+      "default": 0
+    },
+    "montant_proposition_moa": {
+      "type": "number",
+      "title": "Montant 1\u00e8re proposition MOA/CM (\u20ac)",
+      "default": 0
+    },
+    "montant_negocie_final": {
+      "type": "number",
+      "title": "Montant n\u00e9goci\u00e9 final (\u20ac)",
+      "default": 0
+    },
+    "formalisation": {
+      "type": "string",
+      "title": "Formalisation",
+      "enum": [
+        "OS",
+        "avenant",
+        "DG",
+        "DAPT",
+        "transaction",
+        ""
+      ]
+    },
+    "date_formalisation": {
+      "type": "string",
+      "format": "date",
+      "title": "Date Formalisation"
+    }
+  },
+  "required": [
+    "marche_id"
+  ]
+}

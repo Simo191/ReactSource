@@ -1,0 +1,95 @@
+{
+  "name": "DecompteTravaux",
+  "type": "object",
+  "title": "D\u00e9compte de Travaux",
+  "description": "D\u00e9comptes mensuels rattach\u00e9s aux PDM",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "releve_id": {
+      "type": "string",
+      "title": "Relev\u00e9 ID (PDM parent)"
+    },
+    "designation": {
+      "type": "string",
+      "title": "D\u00e9signation"
+    },
+    "du": {
+      "type": "string",
+      "format": "date",
+      "title": "Du"
+    },
+    "au": {
+      "type": "string",
+      "format": "date",
+      "title": "Au"
+    },
+    "statut": {
+      "type": "string",
+      "title": "Statut",
+      "enum": [
+        "Projet",
+        "Valid\u00e9",
+        "Transmis",
+        "Refus\u00e9"
+      ],
+      "default": "Projet"
+    },
+    "montant_prevu": {
+      "type": "number",
+      "title": "Montant Pr\u00e9vu (\u20ac)",
+      "default": 0
+    },
+    "montant_nouveau": {
+      "type": "number",
+      "title": "Montant Nouveau (\u20ac)",
+      "default": 0
+    },
+    "montant_cumule": {
+      "type": "number",
+      "title": "Montant Cumul\u00e9 (\u20ac)",
+      "default": 0
+    },
+    "montant_releve": {
+      "type": "number",
+      "title": "Montant Relev\u00e9 (\u20ac)",
+      "default": 0
+    },
+    "pourcentage_revision": {
+      "type": "number",
+      "title": "% R\u00e9vision",
+      "default": 0
+    },
+    "revision_eur": {
+      "type": "number",
+      "title": "R\u00e9vision \u20ac",
+      "default": 0
+    },
+    "montant_revise": {
+      "type": "number",
+      "title": "Montant R\u00e9vis\u00e9 (\u20ac)",
+      "default": 0
+    },
+    "montant_ht_entreprise": {
+      "type": "number",
+      "title": "Montant HT Entreprise (\u20ac)",
+      "default": 0
+    },
+    "montant_ht_decompte_retenu": {
+      "type": "number",
+      "title": "Montant HT D\u00e9compte Retenu (\u20ac)",
+      "default": 0
+    },
+    "avancement": {
+      "type": "number",
+      "title": "Avancement (%)",
+      "default": 0
+    }
+  },
+  "required": [
+    "marche_id",
+    "designation"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "name": "LigneReleve",
+  "type": "object",
+  "title": "Ligne de Relev\u00e9",
+  "description": "Lignes de m\u00e9tr\u00e9s d'un relev\u00e9 de travaux (format LEA)",
+  "properties": {
+    "releve_id": {
+      "type": "string",
+      "title": "Relev\u00e9 ID"
+    },
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "num_article": {
+      "type": "string",
+      "title": "N\u00b0 Article"
+    },
+    "type_ligne": {
+      "type": "string",
+      "title": "Type",
+      "enum": [
+        "SP",
+        "FO",
+        "COMMANDE",
+        "TITRE"
+      ],
+      "default": "SP"
+    },
+    "referentiel": {
+      "type": "string",
+      "title": "R\u00e9f\u00e9rentiel"
+    },
+    "rubrique": {
+      "type": "string",
+      "title": "Rubrique"
+    },
+    "bpu": {
+      "type": "string",
+      "title": "N0/BPU"
+    },
+    "designation": {
+      "type": "string",
+      "title": "D\u00e9signation"
+    },
+    "numero_travaux": {
+      "type": "string",
+      "title": "Num\u00e9ro du travail"
+    },
+    "nature_ouvrage": {
+      "type": "string",
+      "title": "Nature d'Ouvrage"
+    },
+    "unite": {
+      "type": "string",
+      "title": "Unit\u00e9"
+    },
+    "cs": {
+      "type": "string",
+      "title": "CS"
+    },
+    "dqe_quantite": {
+      "type": "number",
+      "title": "DQE Quantit\u00e9 March\u00e9",
+      "default": 0
+    },
+    "pu": {
+      "type": "number",
+      "title": "Prix Unitaire (\u20ac)",
+      "default": 0
+    },
+    "part_mandataire": {
+      "type": "number",
+      "title": "Part Mandataire (\u20ac)",
+      "default": 0
+    },
+    "part_cotraitant1": {
+      "type": "number",
+      "title": "Part Co-traitant 1 (\u20ac)",
+      "default": 0
+    },
+    "part_cotraitant2": {
+      "type": "number",
+      "title": "Part Co-traitant 2 (\u20ac)",
+      "default": 0
+    },
+    "part_cotraitant3": {
+      "type": "number",
+      "title": "Part Co-traitant 3 (\u20ac)",
+      "default": 0
+    },
+    "quantite_releve_moe": {
+      "type": "number",
+      "title": "Qt\u00e9 Relev\u00e9e MOE",
+      "default": 0
+    },
+    "quantite_releve_entreprise": {
+      "type": "number",
+      "title": "Qt\u00e9 Relev\u00e9e Entreprise",
+      "default": 0
+    },
+    "commentaire_moe": {
+      "type": "string",
+      "title": "Commentaire MOE"
+    },
+    "quantite_retenue": {
+      "type": "number",
+      "title": "Qt\u00e9 Retenue",
+      "default": 0
+    },
+    "quantite_cumulee": {
+      "type": "number",
+      "title": "Qt\u00e9 Cumul\u00e9e",
+      "default": 0
+    },
+    "totale_estimee": {
+      "type": "number",
+      "title": "Totale Estim\u00e9e",
+      "default": 0
+    },
+    "cle_globale": {
+      "type": "string",
+      "title": "Cl\u00e9 Globale"
+    },
+    "dpgf": {
+      "type": "string",
+      "title": "DPGF"
+    }
+  },
+  "required": [
+    "releve_id",
+    "marche_id"
+  ]
+}

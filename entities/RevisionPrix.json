@@ -1,0 +1,50 @@
+{
+  "name": "RevisionPrix",
+  "type": "object",
+  "title": "R\u00e9vision de Prix",
+  "description": "Configuration des r\u00e9visions ou actualisations de prix",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "type_revision": {
+      "type": "string",
+      "title": "Type",
+      "enum": [
+        "Calcul des R\u00e9visions de Prix",
+        "Calcul de l'Actualisation des Prix"
+      ]
+    },
+    "part_fixe": {
+      "type": "number",
+      "title": "Part fixe (a)",
+      "default": 0.15
+    },
+    "formule_unique": {
+      "type": "boolean",
+      "title": "Formule unique (\u03b2)",
+      "default": true
+    },
+    "date_conditions_eco": {
+      "type": "string",
+      "format": "date",
+      "title": "Date conditions \u00e9conomiques"
+    },
+    "index_nom": {
+      "type": "string",
+      "title": "Nom de l'Index"
+    },
+    "index_quote_part": {
+      "type": "number",
+      "title": "Quote-part"
+    },
+    "index_url": {
+      "type": "string",
+      "title": "Lien vers l'index"
+    }
+  },
+  "required": [
+    "marche_id"
+  ]
+}

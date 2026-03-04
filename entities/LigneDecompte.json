@@ -1,0 +1,116 @@
+{
+  "name": "LigneDecompte",
+  "type": "object",
+  "title": "Ligne de D\u00e9compte",
+  "description": "Lignes d\u00e9taill\u00e9es d'un d\u00e9compte de travaux",
+  "properties": {
+    "decompte_id": {
+      "type": "string",
+      "title": "D\u00e9compte ID"
+    },
+    "releve_id": {
+      "type": "string",
+      "title": "Relev\u00e9 ID (PDM)"
+    },
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "source": {
+      "type": "string",
+      "title": "Source"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "title": "Date"
+    },
+    "article": {
+      "type": "string",
+      "title": "Article"
+    },
+    "designation": {
+      "type": "string",
+      "title": "D\u00e9signation"
+    },
+    "periode": {
+      "type": "string",
+      "title": "P\u00e9riode"
+    },
+    "dqe_marche": {
+      "type": "string",
+      "title": "DQE March\u00e9"
+    },
+    "referentiel": {
+      "type": "string",
+      "title": "R\u00e9f\u00e9rentiel"
+    },
+    "nature_ouvrage": {
+      "type": "string",
+      "title": "Nature d'Ouvrage"
+    },
+    "quantite_c": {
+      "type": "number",
+      "title": "Qt\u00e9 C",
+      "default": 0
+    },
+    "quantite_releve": {
+      "type": "number",
+      "title": "Qt\u00e9 Relev\u00e9e",
+      "default": 0
+    },
+    "commentaire": {
+      "type": "string",
+      "title": "Commentaire"
+    },
+    "r": {
+      "type": "string",
+      "title": "R"
+    },
+    "qte_cumulee": {
+      "type": "number",
+      "title": "Qt\u00e9 Cumul\u00e9e",
+      "default": 0
+    },
+    "total_qte": {
+      "type": "number",
+      "title": "Total Qt\u00e9",
+      "default": 0
+    },
+    "qte_globale_restante": {
+      "type": "number",
+      "title": "Qt\u00e9 Globale Restante",
+      "default": 0
+    },
+    "unite": {
+      "type": "string",
+      "title": "Unit\u00e9"
+    },
+    "pu": {
+      "type": "number",
+      "title": "PU (\u20ac)",
+      "default": 0
+    },
+    "cr": {
+      "type": "string",
+      "title": "CR"
+    },
+    "maj": {
+      "type": "string",
+      "title": "Maj."
+    },
+    "pu_ref": {
+      "type": "string",
+      "title": "PU R\u00e9f"
+    },
+    "montant": {
+      "type": "number",
+      "title": "Montant (\u20ac)",
+      "default": 0
+    }
+  },
+  "required": [
+    "decompte_id",
+    "marche_id"
+  ]
+}

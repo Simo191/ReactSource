@@ -1,0 +1,61 @@
+{
+  "name": "AutreElement",
+  "type": "object",
+  "title": "Autre \u00c9l\u00e9ment",
+  "description": "Autres \u00e9l\u00e9ments financiers (r\u00e9factions, indemnisations, primes, etc.)",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "type_charge": {
+      "type": "string",
+      "title": "Type de charge",
+      "enum": [
+        "R\u00e9faction",
+        "Indemnisation du titulaire",
+        "Indemnisation de SNCF",
+        "Sanctions",
+        "Primes",
+        "Remises",
+        "Bonus",
+        "Malus",
+        "DRC",
+        "Autre soumis \u00e0 TVA",
+        "Autre non-soumis \u00e0 TVA"
+      ]
+    },
+    "libelle": {
+      "type": "string",
+      "title": "Libell\u00e9"
+    },
+    "taux_tva": {
+      "type": "number",
+      "title": "Taux TVA",
+      "default": 0.2
+    },
+    "montant_soumis_tva": {
+      "type": "number",
+      "title": "D\u00e9compte soumis TVA (\u20ac)",
+      "default": 0
+    },
+    "montant_revision": {
+      "type": "number",
+      "title": "R\u00e9vision/Actualisation (\u20ac)",
+      "default": 0
+    },
+    "montant_non_soumis_tva": {
+      "type": "number",
+      "title": "Non soumis TVA (\u20ac)",
+      "default": 0
+    },
+    "observations": {
+      "type": "string",
+      "title": "Observations"
+    }
+  },
+  "required": [
+    "marche_id",
+    "libelle"
+  ]
+}

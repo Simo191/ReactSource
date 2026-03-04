@@ -1,0 +1,44 @@
+{
+  "name": "PenaliteAutre",
+  "type": "object",
+  "title": "P\u00e9nalit\u00e9 Autre",
+  "description": "P\u00e9nalit\u00e9s autres que celles li\u00e9es aux d\u00e9lais d'ex\u00e9cution",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "libelle": {
+      "type": "string",
+      "title": "Libell\u00e9"
+    },
+    "article_cps": {
+      "type": "string",
+      "title": "Article du CPS"
+    },
+    "montant_penalite": {
+      "type": "number",
+      "title": "Montant unitaire (\u20ac)"
+    },
+    "unite": {
+      "type": "string",
+      "title": "Unit\u00e9"
+    },
+    "quantite": {
+      "type": "number",
+      "title": "Quantit\u00e9"
+    },
+    "penalite_applicable": {
+      "type": "number",
+      "title": "P\u00e9nalit\u00e9 applicable (\u20ac)"
+    },
+    "observations": {
+      "type": "string",
+      "title": "Observations"
+    }
+  },
+  "required": [
+    "marche_id",
+    "libelle"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "MasseInitiale",
+  "type": "object",
+  "title": "Masse Initiale",
+  "description": "\u00c9l\u00e9ments de la masse initiale des travaux (commande, avenants, tranches)",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "libelle": {
+      "type": "string",
+      "title": "Libell\u00e9"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "title": "Date"
+    },
+    "montant_ht": {
+      "type": "number",
+      "title": "Montant HT (\u20ac)",
+      "default": 0
+    },
+    "taux_tva": {
+      "type": "number",
+      "title": "Taux TVA",
+      "default": 0.2
+    },
+    "ordre": {
+      "type": "integer",
+      "title": "Ordre d'affichage",
+      "default": 0
+    }
+  },
+  "required": [
+    "marche_id",
+    "libelle"
+  ]
+}

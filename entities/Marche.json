@@ -1,0 +1,144 @@
+{
+  "name": "Marche",
+  "type": "object",
+  "title": "March\u00e9",
+  "description": "March\u00e9 de travaux avec informations g\u00e9n\u00e9rales",
+  "properties": {
+    "projet_id": {
+      "type": "string",
+      "title": "Projet ID"
+    },
+    "maitre_ouvrage": {
+      "type": "string",
+      "title": "Ma\u00eetre d'Ouvrage"
+    },
+    "objet_marche": {
+      "type": "string",
+      "title": "Objet du March\u00e9"
+    },
+    "cps_numero": {
+      "type": "string",
+      "title": "CPS n\u00b0"
+    },
+    "titulaire": {
+      "type": "string",
+      "title": "Titulaire"
+    },
+    "mandataire": {
+      "type": "string",
+      "title": "Mandataire"
+    },
+    "type_groupement": {
+      "type": "string",
+      "title": "Type de Groupement",
+      "enum": [
+        "",
+        "Solidaire",
+        "Conjoint"
+      ]
+    },
+    "type_decompte": {
+      "type": "string",
+      "title": "Type de D\u00e9compte",
+      "enum": [
+        "D\u00e9compte G\u00e9n\u00e9ral",
+        "D\u00e9compte Partiel",
+        "D\u00e9compte de Liquidation"
+      ]
+    },
+    "type_reception": {
+      "type": "string",
+      "title": "Type de R\u00e9ception",
+      "enum": [
+        "R\u00e9ception",
+        "R\u00e9ception partielle",
+        "Derni\u00e8re r\u00e9ception partielle",
+        "Constatations"
+      ]
+    },
+    "emplacement_travaux": {
+      "type": "string",
+      "title": "Emplacement des Travaux"
+    },
+    "numero_compte": {
+      "type": "string",
+      "title": "N\u00b0 de Compte"
+    },
+    "numero_erp": {
+      "type": "string",
+      "title": "N\u00b0 ERP"
+    },
+    "numero_ctc": {
+      "type": "string",
+      "title": "N\u00b0 CTC"
+    },
+    "numero_ctr": {
+      "type": "string",
+      "title": "N\u00b0 CTR"
+    },
+    "type_commande": {
+      "type": "string",
+      "title": "Type de Commande",
+      "enum": [
+        "Commande",
+        "March\u00e9 Subs\u00e9quent"
+      ]
+    },
+    "date_notification": {
+      "type": "string",
+      "format": "date",
+      "title": "Date de notification"
+    },
+    "date_achevement": {
+      "type": "string",
+      "format": "date",
+      "title": "Date d'ach\u00e8vement des travaux"
+    },
+    "date_procedure_reception": {
+      "type": "string",
+      "format": "date",
+      "title": "Date Proc\u00e9dure Pr\u00e9alable R\u00e9ception"
+    },
+    "date_notification_reception": {
+      "type": "string",
+      "format": "date",
+      "title": "Date notification d\u00e9cision r\u00e9ception"
+    },
+    "date_levee_reserves": {
+      "type": "string",
+      "format": "date",
+      "title": "Date PV lev\u00e9e des r\u00e9serves"
+    },
+    "date_reception_pdf": {
+      "type": "string",
+      "format": "date",
+      "title": "Date r\u00e9ception Projet d\u00e9compte final"
+    },
+    "taux_tva": {
+      "type": "number",
+      "title": "Taux TVA",
+      "default": 0.2
+    },
+    "statut": {
+      "type": "string",
+      "title": "Statut",
+      "enum": [
+        "En pr\u00e9paration",
+        "En cours",
+        "Notifi\u00e9",
+        "Accept\u00e9",
+        "Cl\u00f4tur\u00e9"
+      ],
+      "default": "En pr\u00e9paration"
+    },
+    "dg_sur_table": {
+      "type": "boolean",
+      "title": "DG sur table",
+      "default": false
+    }
+  },
+  "required": [
+    "objet_marche",
+    "titulaire"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Avenant",
+  "type": "object",
+  "title": "Avenant",
+  "description": "Avenants aux march\u00e9s de travaux",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "numero_avenant": {
+      "type": "string",
+      "title": "N\u00b0 Avenant"
+    },
+    "objet": {
+      "type": "string",
+      "title": "Objet de l'avenant"
+    },
+    "type_avenant": {
+      "type": "string",
+      "title": "Type d'avenant",
+      "enum": [
+        "Prix",
+        "D\u00e9lai",
+        "Mixte (Prix + D\u00e9lai)",
+        "Technique",
+        "Administratif"
+      ],
+      "default": "Prix"
+    },
+    "date_notification": {
+      "type": "string",
+      "format": "date",
+      "title": "Date de notification"
+    },
+    "date_signature": {
+      "type": "string",
+      "format": "date",
+      "title": "Date de signature"
+    },
+    "montant_ht": {
+      "type": "number",
+      "title": "Montant HT (\u20ac)",
+      "default": 0
+    },
+    "delai_supplementaire": {
+      "type": "integer",
+      "title": "D\u00e9lai suppl\u00e9mentaire (jours)",
+      "default": 0
+    },
+    "motif": {
+      "type": "string",
+      "title": "Motif d\u00e9taill\u00e9"
+    },
+    "statut": {
+      "type": "string",
+      "title": "Statut",
+      "enum": [
+        "En pr\u00e9paration",
+        "En validation",
+        "Notifi\u00e9",
+        "Sign\u00e9",
+        "Ex\u00e9cut\u00e9"
+      ],
+      "default": "En pr\u00e9paration"
+    },
+    "fichier_url": {
+      "type": "string",
+      "title": "Fichier URL"
+    }
+  },
+  "required": [
+    "marche_id",
+    "numero_avenant",
+    "objet"
+  ]
+}

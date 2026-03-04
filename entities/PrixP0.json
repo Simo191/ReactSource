@@ -1,0 +1,67 @@
+{
+  "name": "PrixP0",
+  "type": "object",
+  "title": "Prix P0",
+  "description": "Prix objectif du march\u00e9 (P0) issus de LEA ESTIMATION",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "ouvrage": {
+      "type": "string",
+      "title": "Ouvrage"
+    },
+    "referentiel": {
+      "type": "string",
+      "title": "R\u00e9f\u00e9rentiel"
+    },
+    "rubrique": {
+      "type": "string",
+      "title": "Rubrique"
+    },
+    "n0": {
+      "type": "string",
+      "title": "N0"
+    },
+    "bpu": {
+      "type": "string",
+      "title": "BPU"
+    },
+    "designation": {
+      "type": "string",
+      "title": "D\u00e9signation"
+    },
+    "unite": {
+      "type": "string",
+      "title": "Unit\u00e9"
+    },
+    "quantite": {
+      "type": "number",
+      "title": "Quantit\u00e9",
+      "default": 0
+    },
+    "prix_unitaire": {
+      "type": "number",
+      "title": "Prix Unitaire (\u20ac)",
+      "default": 0
+    },
+    "pourcentage_maj_min": {
+      "type": "number",
+      "title": "% Maj/Min",
+      "default": 0
+    },
+    "montant_ht": {
+      "type": "number",
+      "title": "Montant HT (\u20ac)",
+      "default": 0
+    },
+    "dpgf": {
+      "type": "string",
+      "title": "DPGF"
+    }
+  },
+  "required": [
+    "marche_id"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Cotraitant",
+  "type": "object",
+  "title": "Co-traitant",
+  "description": "Co-traitants et mandataires du march\u00e9",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "nom": {
+      "type": "string",
+      "title": "Nom de l'entreprise"
+    },
+    "type": {
+      "type": "string",
+      "title": "Type",
+      "enum": [
+        "Mandataire",
+        "Co-traitant"
+      ],
+      "default": "Co-traitant"
+    },
+    "part_marche": {
+      "type": "number",
+      "title": "Part du march\u00e9 (%)",
+      "default": 0
+    },
+    "montant_estime": {
+      "type": "number",
+      "title": "Montant estim\u00e9 (\u20ac)",
+      "default": 0
+    }
+  },
+  "required": [
+    "marche_id",
+    "nom"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "SousTraitant",
+  "type": "object",
+  "title": "Sous-Traitant",
+  "description": "Suivi des sous-traitants et de leurs acomptes",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "entreprise_declarante": {
+      "type": "string",
+      "title": "Entreprise d\u00e9clarante"
+    },
+    "sous_traitant": {
+      "type": "string",
+      "title": "Sous-traitant"
+    },
+    "details": {
+      "type": "string",
+      "title": "D\u00e9tails"
+    },
+    "montant_declare_ht": {
+      "type": "number",
+      "title": "Montant d\u00e9clar\u00e9 HT (\u20ac)",
+      "default": 0
+    },
+    "somme_acomptes_ht": {
+      "type": "number",
+      "title": "Somme acomptes HT (\u20ac)",
+      "default": 0
+    }
+  },
+  "required": [
+    "marche_id"
+  ]
+}

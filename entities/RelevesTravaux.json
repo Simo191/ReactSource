@@ -1,0 +1,84 @@
+{
+  "name": "RelevesTravaux",
+  "type": "object",
+  "title": "Relev\u00e9 de Travaux",
+  "description": "Relev\u00e9s de travaux (d\u00e9comptes mensuels)",
+  "properties": {
+    "marche_id": {
+      "type": "string",
+      "title": "March\u00e9 ID"
+    },
+    "numero": {
+      "type": "string",
+      "title": "N\u00b0 Relev\u00e9"
+    },
+    "nature": {
+      "type": "string",
+      "title": "Nature des travaux / Phase / Lieu"
+    },
+    "date_releve": {
+      "type": "string",
+      "format": "date",
+      "title": "Date du relev\u00e9"
+    },
+    "montant_prevu": {
+      "type": "number",
+      "title": "Montant Pr\u00e9vu (\u20ac)",
+      "default": 0
+    },
+    "montant_travaux_moe": {
+      "type": "number",
+      "title": "Montant Travaux MOE (\u20ac)",
+      "default": 0
+    },
+    "montant_travaux_entreprise": {
+      "type": "number",
+      "title": "Montant Travaux Entreprise (\u20ac)",
+      "default": 0
+    },
+    "montant_revision": {
+      "type": "number",
+      "title": "Montant R\u00e9vision (\u20ac)",
+      "default": 0
+    },
+    "source_rp": {
+      "type": "string",
+      "title": "Source RP"
+    },
+    "statut": {
+      "type": "string",
+      "title": "Statut",
+      "enum": [
+        "Brouillon",
+        "Valid\u00e9",
+        "Transmis",
+        "Refus\u00e9"
+      ],
+      "default": "Brouillon"
+    },
+    "dmc": {
+      "type": "string",
+      "title": "DMC"
+    },
+    "botte": {
+      "type": "string",
+      "title": "BOTTE"
+    },
+    "acm": {
+      "type": "string",
+      "title": "ACM"
+    },
+    "spee": {
+      "type": "string",
+      "title": "SPEE"
+    },
+    "commentaires": {
+      "type": "string",
+      "title": "Commentaires"
+    }
+  },
+  "required": [
+    "marche_id",
+    "numero"
+  ]
+}

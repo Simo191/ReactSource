@@ -1,0 +1,53 @@
+{
+  "name": "Projet",
+  "type": "object",
+  "title": "Projet",
+  "description": "Projet regroupant un ou plusieurs march\u00e9s de travaux",
+  "properties": {
+    "nom": {
+      "type": "string",
+      "title": "Nom du Projet"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "maitre_ouvrage": {
+      "type": "string",
+      "title": "Ma\u00eetre d'Ouvrage"
+    },
+    "emplacement": {
+      "type": "string",
+      "title": "Emplacement"
+    },
+    "date_debut": {
+      "type": "string",
+      "format": "date",
+      "title": "Date de d\u00e9but"
+    },
+    "date_fin_prevue": {
+      "type": "string",
+      "format": "date",
+      "title": "Date de fin pr\u00e9vue"
+    },
+    "statut": {
+      "type": "string",
+      "title": "Statut",
+      "enum": [
+        "En pr\u00e9paration",
+        "En cours",
+        "Termin\u00e9",
+        "Suspendu"
+      ],
+      "default": "En cours"
+    },
+    "budget_global": {
+      "type": "number",
+      "title": "Budget Global (\u20ac)",
+      "default": 0
+    }
+  },
+  "required": [
+    "nom"
+  ]
+}
